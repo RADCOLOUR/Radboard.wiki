@@ -30,3 +30,34 @@ If you are installing from a computer:
 2. Enable **USB Debugging** in Developer Options
 3. Connect your device to your computer via USB
 4. Open Terminal and install the APK via ADB.
+
+## Google Play Protect Warning
+
+Because Radboard is not distributed through the Play Store, Google Play Protect may display a warning when installing. This is expected for all sideloaded apps and does not mean the app is harmful.
+
+To proceed:
+- Tap **Install Anyway** on the Play Protect warning screen, or
+- Temporarily disable Play Protect in **Play Store → Menu → Play Protect → Settings**
+
+If you are concerned, the full source code is available on [GitHub](https://github.com/RADCOLOUR/Radboard) for review.
+
+---
+
+## Updating
+
+Radboard checks for updates automatically on every launch. When an update is available you will be prompted to download and install it directly from within the app.
+
+To update manually, download the latest APK from the [releases page](https://github.com/RADCOLOUR/Radboard/releases) and install it over the existing version. You do not need to uninstall first as long as the APK is signed with the same key (it should be).
+
+---
+
+## Uninstalling
+Go to **Settings → Apps → Radboard → Uninstall**.
+
+If the app is set as a home launcher it may be protected from uninstall. In that case use ADB:
+```bash
+adb shell pm uninstall com.radcolour.myapplication
+```
+
+---
+
