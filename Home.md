@@ -72,4 +72,3 @@ The tested devices are here:
 
 ---
 
-*Radboard is free to use, if you would like to post a variant of this software based off of this code, please credit me.*
