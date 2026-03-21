@@ -18,10 +18,10 @@ Tap along to any song to calculate the BPM in real time. For accuracy, please ta
 Track how long your session has been. Start, stop and reset at any time. The timer keeps running in the background while you use other parts of the app.
 
 ### Chord Progressions
-Build a chord progression for a song by adding sections (Verse, Chorus, Bridge etc.) and populating them with chords from the library. Each chord displays a live fretboard diagram inline. Please do note that as of v1.0.2, these progressions cannot be saved as a separate file.
+Build a chord progression for a song by adding sections (Verse, Chorus, Bridge etc.) and populating them with chords from the library. Each chord displays a live fretboard diagram inline. All chord progressions made in this menu will be saved in the current project you are in.
 
 ### Notepad
-A persistent scratchpad for lyrics, ideas and notes. Supports bold and bullet point formatting. Please do note that as of v1.0.2, the things written in the notepad cannot be saved as a separate file.
+A persistent scratchpad for lyrics, ideas and notes. Supports bold and bullet point formatting. All files written in Notepad will be saved in the current project you are in.
 
 ### Key & Scale Finder (In Chords)
 Select a root note and scale type to highlight which chords in the library naturally fit that key. Supports Major, Natural Minor, Harmonic Minor, Pentatonic Major, Pentatonic Minor, Blues, Dorian and Mixolydian.
