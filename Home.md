@@ -49,8 +49,6 @@ New to Radboard? Start here:
 |---|---|
 | [Installation](Installation) | How to install the APK on your device |
 | [Quick Start](Quick-Start) | Overview of every screen and feature |
-| [Using Chords](Using-Chords) | Browsing, filtering and reading chord diagrams |
-| [Chord Progressions](Chord-Progressions) | Building and managing song progressions |
 | [Rad Format](Rad-Format) | Full reference for the .radpack file format |
 | [Settings](Settings) | Configuring Radboard |
 
