@@ -1,0 +1,1 @@
+*Having trouble? [Open an issue](https://github.com/RADCOLOUR/Radboard/issues) on GitHub.*
