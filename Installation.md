@@ -8,7 +8,7 @@ Radboard is distributed as an APK file and is not available on the Google Play S
 
 - Android 11 or above
 - Landscape orientation support
-- ~15MB free storage
+- ~30MB free storage
 
 ---
 
@@ -18,7 +18,7 @@ Radboard is distributed as an APK file and is not available on the Google Play S
 2. Under **Assets** tap or click the `.apk` file to download it
 3. Once downloaded, open the file on your device
 4. If prompted by Google Play Protect, tap **Install Anyway**
-5. If prompted to allow installs from unknown sources, tap **Settings**, enable it, then go back and tap **Install. This is required for the Auto Updates.**
+5. If prompted to allow installs from unknown sources, tap **Settings**, enable it, then go back and tap **Install**. This is required for the Auto Updates.
 
 ---
 
