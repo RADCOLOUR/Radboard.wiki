@@ -27,6 +27,8 @@ Calculates the BPM of any song by tapping along to the beat.
 
 ### Active Project
 The top bar shows the name of your currently active project. Tap it to open the project picker and switch between projects. Everything in the Notepad and Chord Progressions screens belongs to the active project.
+> [!TIP]
+> This feature works with [Radboard Companion](https://github.com/RADCOLOUR/Radboard-Companion)
 
 ---
 
@@ -39,7 +41,11 @@ Swipe from the left edge of the screen or tap the **menu icon** in the top left 
 | Chords | Opens the chord library |
 | Notepad | Opens the scratchpad for the active project |
 | Chord Progressions | Opens the progression builder for the active project |
+| Project Info | Opens helpful information about the active project, which can be edited |
 | Settings | Opens app settings |
+
+> [!TIP]
+> Notepad, Chord Progressions and the Project Info menu work with [Radboard Companion](https://github.com/RADCOLOUR/Radboard-Companion)
 
 ---
 
@@ -86,6 +92,9 @@ The folder contains:
 - `info.txt` — project metadata (name, created date, BPM, key)
 
 These are plain text files and can be opened and edited on any device.
+
+> [!TIP]
+> This feature works with [Radboard Companion](https://github.com/RADCOLOUR/Radboard-Companion)
 
 ---
 
