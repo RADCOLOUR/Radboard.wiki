@@ -66,11 +66,7 @@ New to Radboard? Start here:
 
 Radboard is built and tested on **LineageOS Android 11** and the **Amazon Echo Show 5**. It should run on any Android device running Android 11 or above in landscape orientation.
 
-The tested devices are here:
-* Amazon Echo Show 5" (1st Gen), Android 11 - Okay
-* Xperia, Android 14 - Okay
-* Samsung Galaxy Note20 (5G) - Android 13 - Not Recommended 
-
+The tested devices are on [This Page](Compatibility)
 ---
 
 ## Links
