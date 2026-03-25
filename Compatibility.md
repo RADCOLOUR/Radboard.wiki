@@ -16,6 +16,9 @@ When pushing updates, some devices are tested with the new version to check for 
 ***
 ## Reports From Tested Hardware
 
+[Amazon-Echo-Show-5-Compatibility-v1.2.0.md](https://github.com/user-attachments/files/26254958/Amazon-Echo-Show-5-Compatibility.md)
+
+
 > [!CAUTION]
 > If your device has similar traits to a device that has failed its report / is not recommended, please double check in the reports based on the errors and faults that are listed. The most common ones to check are Aspect Ratio, Screen Size (Pixels) and Hardware Limitations.
 
