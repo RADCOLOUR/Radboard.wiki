@@ -2,6 +2,12 @@
 
 Radboard uses a custom file format family for sharing and importing chords. This page documents the full specification for all three file types so you can create your own chord files by hand or build tools that generate them.
 
+> [!TIP]
+> When making .radpack files, it is best to use the [Radboard Companion](https://github.com/RADCOLOUR/Radboard-Companion) in order to get quick and easy files you can then import into the app.
+
+> [!CAUTION] 
+> Writing  .radpack files in a text editor is not recommended, but can be done.
+
 ---
 
 ## File Types
