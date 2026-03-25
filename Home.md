@@ -27,7 +27,10 @@ A persistent scratchpad for lyrics, ideas and notes. Supports bold and bullet po
 Select a root note and scale type to highlight which chords in the library naturally fit that key. Supports Major, Natural Minor, Harmonic Minor, Pentatonic Major, Pentatonic Minor, Blues, Dorian and Mixolydian.
 
 ### Custom Chord Import
-Extend the chord library by importing `.radguitar`, `.radbass` or `.radpack` files. Share chord packs with other Radboard users. See the [Rad Format / Files](Rad-Format) page for full documentation.
+Extend the chord library by importing `.radguitar`, `.radbass` or `.radpack` files. Share chord packs with other Radboard users. See the [Rad Format / Files](Rad-Format) page for full documentation. 
+
+### Project Manager
+Save all BPM, Session Timer, Notepad and Chord Progression data in the project manager. This feature works with [Radboard Companion](https://github.com/RADCOLOUR/Radboard-Companion)
 
 ### Auto Updates
 Radboard checks for updates on every launch and can download and install them directly. Supports both stable and pre-release builds.
