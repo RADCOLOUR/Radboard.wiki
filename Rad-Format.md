@@ -59,10 +59,7 @@ position: 120003@1
 
 ## .radbass
 
-A `.radbass` file defines a single chord for bass. The structure is identical to `.radguitar` except positions use 4 strings instead of 6.
-
-> [!CAUTION]
-> Radbass files will be phased out in one of the coming versions. 
+A `.radbass` file defines a single chord for bass. The structure is identical to `.radguitar` except positions use 4 strings instead of 6. 
 
 ### Example
 ```
@@ -72,6 +69,9 @@ root: G
 type: Compound
 position: 1200@1
 ```
+
+> [!CAUTION]
+> .radbass files will be phased out in one of the coming versions. It is not recommended to make any.
 
 ---
 
