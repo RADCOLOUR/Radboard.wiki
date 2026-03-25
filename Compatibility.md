@@ -15,12 +15,13 @@ When pushing updates, some devices are tested with the new version to check for 
 > We would love if you would like to give reports and statuses on your own hardware so we can bring it to the tested hardware list! 
 ***
 ## Reports From Tested Hardware
+### Amazon-Checkers
+* [Amazon-Echo-Show-5-Compatibility-v1.2.0.md](https://github.com/user-attachments/files/26254958/Amazon-Echo-Show-5-Compatibility.md)
+* [Amazon-Echo-Show-5-Compatibility.v1.2.0.txt](https://github.com/user-attachments/files/26254992/Amazon-Echo-Show-5-Compatibility.txt)
 
-[Amazon-Echo-Show-5-Compatibility-v1.2.0.md](https://github.com/user-attachments/files/26254958/Amazon-Echo-Show-5-Compatibility.md)
-[Amazon-Echo-Show-5-Compatibility.v1.2.0.txt](https://github.com/user-attachments/files/26254992/Amazon-Echo-Show-5-Compatibility.txt)
-
-[Samsung-Galaxy-Note20-5G-Compatibility.v1.2.0.md](https://github.com/user-attachments/files/26255193/Samsung-Galaxy-Note20-5G-Compatibility.-.Copy.md)
-[Samsung-Galaxy-Note20-5G-Compatibility.v1.2.0.txt](https://github.com/user-attachments/files/26255194/Samsung-Galaxy-Note20-5G-Compatibility.txt)
+### c1s
+* [Samsung-Galaxy-Note20-5G-Compatibility.v1.2.0.md](https://github.com/user-attachments/files/26255193/Samsung-Galaxy-Note20-5G-Compatibility.-.Copy.md)
+* [Samsung-Galaxy-Note20-5G-Compatibility.v1.2.0.txt](https://github.com/user-attachments/files/26255194/Samsung-Galaxy-Note20-5G-Compatibility.txt)
 
 
 
