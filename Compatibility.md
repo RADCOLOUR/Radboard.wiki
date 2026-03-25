@@ -5,7 +5,10 @@ When pushing updates, some devices are tested with the new version to check for 
 
 ***
 ## Tested Hardware
-will update soon
+* Amazon Echo Show 5" (1st Gen), Android 11 - Okay
+* Xperia, Android 14 - Okay
+* Samsung Galaxy Note20 (5G) - Android 13 - Not Recommended 
+
 
 > [!TIP]
 > We would love if you would like to give reports and statuses on your own hardware so we can bring it to the tested hardware list! 
