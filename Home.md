@@ -69,6 +69,7 @@ Radboard is built and tested on **LineageOS Android 11** and the **Amazon Echo S
 The tested devices are here:
 * Amazon Echo Show 5" (1st Gen), Android 11 - Okay
 * Xperia, Android 14 - Okay
+* Samsung Galaxy Note20 (5G) - Android 13 - Not Recommended 
 
 ---
 
