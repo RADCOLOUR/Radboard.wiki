@@ -6,7 +6,7 @@ When pushing updates, some devices are tested with the new version to check for 
 ***
 ## Tested Hardware
 * Amazon Echo Show 5" (1st Gen), Android 11 - Okay
-* Xperia, Android 14 - Okay
+* Xperia, Android 14 - Not Recommended
 * Samsung Galaxy Note20 (5G) - Android 13 - Not Recommended 
 * Samsung Galaxy Tab 3 7.0 (T210) - Android 5 - Physically Cannot Run
 
