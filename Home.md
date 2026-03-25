@@ -64,9 +64,11 @@ New to Radboard? Start here:
 
 ## Device Compatibility
 
-Radboard is built and tested on **LineageOS Android 11** and the **Amazon Echo Show 5**. It should run on any Android device running Android 11 or above in landscape orientation.
+Radboard is built and tested on **LineageOS Android 11** and the **Amazon Echo Show 5**. It should run on most Android devices running Android 11 or above in landscape orientation.
 
-The tested devices are on [This Page](Compatibility)
+> [!TIP]
+> The compatibility page is on [This Page](Compatibility)
+
 ---
 
 ## Links
