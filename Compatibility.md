@@ -19,6 +19,10 @@ When pushing updates, some devices are tested with the new version to check for 
 [Amazon-Echo-Show-5-Compatibility-v1.2.0.md](https://github.com/user-attachments/files/26254958/Amazon-Echo-Show-5-Compatibility.md)
 [Amazon-Echo-Show-5-Compatibility.v1.2.0.txt](https://github.com/user-attachments/files/26254992/Amazon-Echo-Show-5-Compatibility.txt)
 
+[Samsung-Galaxy-Note20-5G-Compatibility.v1.2.0.md](https://github.com/user-attachments/files/26255193/Samsung-Galaxy-Note20-5G-Compatibility.-.Copy.md)
+[Samsung-Galaxy-Note20-5G-Compatibility.v1.2.0.txt](https://github.com/user-attachments/files/26255194/Samsung-Galaxy-Note20-5G-Compatibility.txt)
+
+
 
 > [!CAUTION]
 > If your device has similar traits to a device that has failed its report / is not recommended, please double check in the reports based on the errors and faults that are listed. The most common ones to check are Aspect Ratio, Screen Size (Pixels) and Hardware Limitations.
