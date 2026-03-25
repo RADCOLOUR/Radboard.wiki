@@ -17,6 +17,7 @@ When pushing updates, some devices are tested with the new version to check for 
 ## Reports From Tested Hardware
 
 [Amazon-Echo-Show-5-Compatibility-v1.2.0.md](https://github.com/user-attachments/files/26254958/Amazon-Echo-Show-5-Compatibility.md)
+[Amazon-Echo-Show-5-Compatibility.v1.2.0.txt](https://github.com/user-attachments/files/26254992/Amazon-Echo-Show-5-Compatibility.txt)
 
 
 > [!CAUTION]
