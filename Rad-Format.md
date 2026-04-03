@@ -15,7 +15,7 @@ Radboard uses a custom file format family for sharing and importing chords. This
 | Extension | Purpose |
 |---|---|
 | `.radguitar` | A single chord with guitar positions only |
-| `.radbass` | A single chord with bass positions only |
+| `.radbass` | A single chord with bass positions only. Not for use with versions v1.3.0 or above |
 | `.radpack` | A collection of chords for both guitar and bass |
 
 All three formats are plain text files and can be created and edited in any text editor.
@@ -71,7 +71,7 @@ position: 1200@1
 ```
 
 > [!CAUTION]
-> .radbass files will be phased out in one of the coming versions. It is not recommended to make any.
+> .radbass files do not work with any version above v1.3.0.
 
 ---
 
