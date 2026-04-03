@@ -11,6 +11,10 @@ Radboard is an open source music production companion app built for Android, des
 ### Chords
 Browse a built-in library of guitar and bass chord diagrams organised by root note or chord type. The Fretboard diagrams show finger positions, barre chords, open and muted strings. Import your own chords using the custom `.radpack`, `.radguitar` and `.radbass` file formats.
 
+> [!CAUTION]
+> .radbass files do not work with any version above v1.3.0. .radguitar is not recommended, please use .radpack.
+
+
 ### BPM Tap
 Tap along to any song to calculate the BPM in real time. For accuracy, please tap it 8-16 times, or more (Depending on time signature)
 
@@ -28,6 +32,9 @@ Select a root note and scale type to highlight which chords in the library natur
 
 ### Custom Chord Import
 Extend the chord library by importing `.radguitar`, `.radbass` or `.radpack` files. Share chord packs with other Radboard users. See the [Rad Format / Files](Rad-Format) page for full documentation. 
+
+> [!CAUTION]
+> .radbass files do not work with any version above v1.3.0. .radguitar is not recommended, please use .radpack.
 
 ### Project Manager
 Save all BPM, Session Timer, Notepad and Chord Progression data in the project manager.
